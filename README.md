@@ -1,48 +1,35 @@
-# Filmes em cêÂ³digo
+# Filmes em código
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+![O mesmo templo à beira-mar passa de um desenho em linhas para uma pintura e uma paisagem realista.](capa/capa.png)
 
+[PT](README.md) · [EN](README.en.md) · [ES](README.es.md)
 
-![O mesmo templo êÂ  beira-mar passa de um desenho em linhas para uma pintura e uma paisagem realista.](guia/assets/banner.jpg)
+## O que é
 
-[PT](README.md) êÂ· [EN](README.en.md) êÂ· [ES](README.es.md)
+Você quer mudar um detalhe do filme e guardar o que já ficou bom. Esta biblioteca mostra como a IA pode escrever as instruções que desenham cada imagem. Se você tem curiosidade e nunca programou, comece por uma demonstração e depois abra o projeto para descobrir como o autor fez aquela cena. Para explorar, basta o navegador.
 
-## O que êÂ©
+[Abrir o guia](https://linnoff88-dev.github.io/arckhe-filmes-em-codigos-lib/guia/) · [Bibliotecas de estilos e filmes em código](https://linnoff88-dev.github.io/arckhe-filmes-em-codigos-lib/guia/#biblioteca) · [Alto realismo em código](https://linnoff88-dev.github.io/arckhe-filmes-em-codigos-lib/guia/#realismo)
 
-VocêÂª quer mudar um detalhe do filme e guardar o que jêÂ¡ ficou bom. Esta biblioteca mostra como a IA pode escrever as instruêÂ§êÂµes que desenham cada imagem. Se vocêÂª tem curiosidade e nunca programou, comece por uma demonstraêÂ§êÂ£o e depois abra o projeto para descobrir como o autor fez aquela cena. Para explorar, basta o navegador.
+## O processo, do início ao fim
 
-[Abrir o guia](https://linnoff88-dev.github.io/ êÂ· [Bibliotecas de estilos e filmes em cêÂ³digo](https://linnoff88-dev.github.io/ êÂ· [Alto realismo em cêÂ³digo](https://linnoff88-dev.github.io/
+1. Você abre o guia, escolhe estilo ou alto realismo e assiste a uma demonstração.
+2. Você abre o repositório do autor, a página que guarda os arquivos do projeto. Se quiser ajuda para ler o código, cole o pedido abaixo no seu assistente junto com o endereço do projeto.
+3. O assistente explica como o detalhe aparece no quadro. Você confere a explicação no filme e no código indicado.
+4. Para criar sua cena, você escolhe uma referência. O assistente escreve o programa, o motor calcula um quadro e você compara o resultado com a referência antes de aprovar a sequência.
+5. O motor salva os quadros aprovados e o programa de montagem combina os quadros com o áudio.
 
-## O processo, do inêÂ­cio ao fim
-
-1. VocêÂª abre o guia, escolhe estilo ou alto realismo e assiste a uma demonstraêÂ§êÂ£o.
-2. VocêÂª abre o repositêÂ³rio do autor, a pêÂ¡gina que guarda os arquivos do projeto. Se quiser ajuda para ler o cêÂ³digo, cole o pedido abaixo no seu assistente junto com o endereêÂ§o do projeto.
-3. O assistente explica como o detalhe aparece no quadro. VocêÂª confere a explicaêÂ§êÂ£o no filme e no cêÂ³digo indicado.
-4. Para criar sua cena, vocêÂª escolhe uma referêÂªncia. O assistente escreve o programa, o motor calcula um quadro e vocêÂª compara o resultado com a referêÂªncia antes de aprovar a sequêÂªncia.
-5. O motor salva os quadros aprovados e o programa de montagem combina os quadros com o êÂ¡udio.
-
-> Explique como o autor deste projeto desenhou um quadro. Escolha um detalhe que eu consiga reconhecer no filme e mostre onde ele aparece no cêÂ³digo.
+> Explique como o autor deste projeto desenhou um quadro. Escolha um detalhe que eu consiga reconhecer no filme e mostre onde ele aparece no código.
 
 ---
 
-## InstalaêÂ§êÂ£o têÂ©cnica
+## Instalação técnica
 
-Para ver a biblioteca no seu computador, use Git e Python 3. No terminal, copie o projeto, entre na pasta e inicie o servidor. Depois abra o endereêÂ§o abaixo.
+Para ver a biblioteca no seu computador, use Git e Python 3. No terminal, copie o projeto, entre na pasta e inicie o servidor. Depois abra o endereço abaixo.
 
 ```sh
-git clone https://github.com/linnoff88-dev/filmes-em-codigos-lib.git
+git clone https://github.com/linnoff88-dev/arckhe-filmes-em-codigos-lib.git
 cd filmes-em-codigos-lib
 python3 -m http.server 8000
 ```
 
 [localhost:8000/guia/](http://localhost:8000/guia/)
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
