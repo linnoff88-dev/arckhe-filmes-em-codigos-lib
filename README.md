@@ -8,7 +8,7 @@
 
 Você quer mudar um detalhe do filme e guardar o que já ficou bom. Esta biblioteca mostra como a IA pode escrever as instruções que desenham cada imagem. Se você tem curiosidade e nunca programou, comece por uma demonstração e depois abra o projeto para descobrir como o autor fez aquela cena. Para explorar, basta o navegador.
 
-[Abrir o guia](https://linnoff88-dev.github.io/arckhe-filmes-em-codigos-lib/guia/) · [Bibliotecas de estilos e filmes em código](https://linnoff88-dev.github.io/arckhe-filmes-em-codigos-lib/guia/#biblioteca) · [Alto realismo em código](https://linnoff88-dev.github.io/arckhe-filmes-em-codigos-lib/guia/#realismo)
+[Abrir o guia](https://linnoff88-dev.github.io/arckhe-filmes-em-codigos-lib/guia/index.html) · [Bibliotecas de estilos e filmes em código](https://linnoff88-dev.github.io/arckhe-filmes-em-codigos-lib/guia/#biblioteca) · [Alto realismo em código](https://linnoff88-dev.github.io/arckhe-filmes-em-codigos-lib/guia/#realismo)
 
 ## O processo, do início ao fim
 
